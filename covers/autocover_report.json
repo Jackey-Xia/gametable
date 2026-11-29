@@ -1,17 +1,11 @@
 {
- "time": "2026-11-29T16:01:51",
+ "time": "2026-11-29T16:05:02",
  "added": [],
- "pending": [
-  {
-   "name": "勇者斗恶龙 怪物仙境4（大师版）",
-   "reason": "匹配有歧义或无命中",
-   "top": ""
-  }
- ],
+ "pending": [],
  "errors": [],
  "stats": {
   "total": 1286,
-  "covered": 1369,
-  "pending_open": 1
+  "covered": 1370,
+  "pending_open": 0
  }
 }
