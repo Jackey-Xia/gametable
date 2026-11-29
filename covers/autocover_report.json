@@ -1,11 +1,21 @@
 {
- "time": "2026-11-29T16:22:17",
- "added": [],
+ "time": "2026-11-29T18:29:26",
+ "added": [
+  {
+   "name": "梦之形",
+   "product": "EP1672-PPSA35789_00-SHAPEOFDREAMS000",
+   "storeName": "梦之形 (日语, 韩语, 简体中文, 繁体中文, 英语)",
+   "score": 0.85,
+   "file": "covers/acb92c5d525caep34.jpg",
+   "role": "P-pad",
+   "bytes": 90943
+  }
+ ],
  "pending": [],
  "errors": [],
  "stats": {
-  "total": 1286,
-  "covered": 1370,
+  "total": 1287,
+  "covered": 1371,
   "pending_open": 0
  }
 }
