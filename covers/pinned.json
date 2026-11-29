@@ -1,8 +1,8 @@
 {
  "_meta": {
-  "count": 1143,
+  "count": 1144,
   "rule": "人工确认过的封面永久锁死: 改名可重挂, 图片绝不删除",
-  "updated": "2026-11-29T16:01:50"
+  "updated": "2026-11-30T00:03:41"
  },
  "locks": {
   "p0001": {
@@ -15050,6 +15050,19 @@
    "role": "P-fill",
    "store": "007 First Light - 豪华版 (日语, 韩语, 简体中文, 繁体中文, 英语)",
    "time": "2026-10-13T08:04:16"
+  },
+  "p1156": {
+   "cn": [
+    "勇者斗恶龙 怪物仙境4（大师版）"
+   ],
+   "en": "Dragon Quest Monsters：The Withered World（Master Edition）",
+   "file": "covers/rc8f0e841dd5be.jpg",
+   "md5": "8f0e841dd5be12629fd67aee6a27dd85",
+   "note": "港服官方大师版专属方图(1400x1400)居中裁3:4满铺; 顶部金色「怪物大师版」横幅完整; 店主E上线 2026-11-29",
+   "platform": "PS",
+   "role": "P-fill",
+   "store": "PS Store HK",
+   "time": "2026-11-30T00:03:41"
   }
  }
 }
