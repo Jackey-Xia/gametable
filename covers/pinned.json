@@ -2,7 +2,7 @@
  "_meta": {
   "count": 1143,
   "rule": "人工确认过的封面永久锁死: 改名可重挂, 图片绝不删除",
-  "updated": "2026-11-29T23:40:47"
+  "updated": "2026-11-29T15:43:39"
  },
  "locks": {
   "p0001": {
@@ -15023,6 +15023,19 @@
    "store": "PS Store HK",
    "time": "2026-11-29T01:32:15"
   },
+  "p1155": {
+   "cn": [
+    "勇者斗恶龙 怪物仙境4"
+   ],
+   "en": "Dragon Quest Monsters：The Withered World",
+   "file": "covers/rcb7df35cf0c98.jpg",
+   "md5": "b7df35cf0c9894f354278322a53b5d2e",
+   "note": "港服官方MASTER方图(1400x1400)居中裁3:4满铺; 无大师版横幅(标准版通用图); 店主E上线 2026-11-29",
+   "platform": "PS",
+   "role": "P-center",
+   "store": "PS Store HK",
+   "time": "2026-11-29T23:40:47"
+  },
   "p_baki_blood_001": {
    "cn": [
     "范马刃牙：血之竞技场（完整版）"
@@ -15037,19 +15050,6 @@
    "role": "P-fill",
    "store": "007 First Light - 豪华版 (日语, 韩语, 简体中文, 繁体中文, 英语)",
    "time": "2026-10-13T08:04:16"
-  },
-  "p1155": {
-   "cn": [
-    "勇者斗恶龙 怪物仙境4"
-   ],
-   "en": "Dragon Quest Monsters：The Withered World",
-   "file": "covers/rcb7df35cf0c98.jpg",
-   "md5": "b7df35cf0c9894f354278322a53b5d2e",
-   "note": "港服官方MASTER方图(1400x1400)居中裁3:4满铺; 无大师版横幅(标准版通用图); 店主E上线 2026-11-29",
-   "platform": "PS",
-   "role": "P-center",
-   "store": "PS Store HK",
-   "time": "2026-11-29T23:40:47"
   }
  }
 }
