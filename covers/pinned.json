@@ -1,8 +1,8 @@
 {
  "_meta": {
-  "count": 1145,
+  "count": 1147,
   "rule": "人工确认过的封面永久锁死: 改名可重挂, 图片绝不删除",
-  "updated": "2026-11-30T16:15:12"
+  "updated": "2026-12-01T00:46:11+0800"
  },
  "locks": {
   "p0001": {
@@ -15076,6 +15076,32 @@
    "role": "P-fill",
    "store": "007 First Light - 豪华版 (日语, 韩语, 简体中文, 繁体中文, 英语)",
    "time": "2026-10-13T08:04:16"
+  },
+  "p1158": {
+   "cn": [
+    "末日的回声"
+   ],
+   "en": "Echoes of the Ena：Enhancea Eaition",
+   "file": "covers/rc955f9aaff909.jpg",
+   "md5": "955f9aaff90905fe1b062d49882b7652",
+   "note": "港服官方PORTRAIT_BANNER竖版(1400x2100)顶对齐裁3:4; ECHOES OF THE END金字+女主完整; 店主B上线 2026-12-01",
+   "platform": "PS",
+   "role": "P-top",
+   "store": "PS Store HK",
+   "time": "2026-12-01T00:46:11+0800"
+  },
+  "p1159": {
+   "cn": [
+    "海绵宝宝：蟹堡王大挑战"
+   ],
+   "en": "SpongeBob SquarePants：Krusty Cook Off",
+   "file": "covers/rc3bece17637ac.jpg",
+   "md5": "3bece17637accd5d1c3bdae0695221cb",
+   "note": "港服官方MASTER方图(1400x1400)居中裁满铺3:4; 中文标题+海绵宝宝+汉堡完整; 店主E上线 2026-12-01",
+   "platform": "PS",
+   "role": "M-center",
+   "store": "PS Store HK",
+   "time": "2026-12-01T00:46:11+0800"
   }
  }
 }
