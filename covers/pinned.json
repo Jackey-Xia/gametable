@@ -2,7 +2,7 @@
  "_meta": {
   "count": 1149,
   "rule": "人工确认过的封面永久锁死: 改名可重挂, 图片绝不删除",
-  "updated": "2026-12-01T01:02:03+0800"
+  "updated": "2026-11-30T17:03:20"
  },
  "locks": {
   "p0001": {
@@ -15088,21 +15088,6 @@
    "store": "PS Store HK",
    "time": "2026-12-01T00:46:11+0800"
   },
-  "p_baki_blood_001": {
-   "cn": [
-    "范马刃牙：血之竞技场（完整版）"
-   ],
-   "en": "Baki-Dou：Blood Arena",
-   "file": "covers/rc528156f686d1.jpg",
-   "id": "JP0078-PPSA29819_00-BAKIDOUMUSASHBDL",
-   "manual": true,
-   "md5": "528156f686d1eb514911bcbab75f1b87",
-   "note": "店长指定红框, 保留顶部DELUXE EDITION, crop34",
-   "platform": "PS",
-   "role": "P-fill",
-   "store": "007 First Light - 豪华版 (日语, 韩语, 简体中文, 繁体中文, 英语)",
-   "time": "2026-10-13T08:04:16"
-  },
   "p1160": {
    "cn": [
     "狼人之末日怒吼（盖亚勇士版）"
@@ -15128,6 +15113,21 @@
    "role": "P-top",
    "store": "PS Store HK",
    "time": "2026-12-01T01:02:03+0800"
+  },
+  "p_baki_blood_001": {
+   "cn": [
+    "范马刃牙：血之竞技场（完整版）"
+   ],
+   "en": "Baki-Dou：Blood Arena",
+   "file": "covers/rc528156f686d1.jpg",
+   "id": "JP0078-PPSA29819_00-BAKIDOUMUSASHBDL",
+   "manual": true,
+   "md5": "528156f686d1eb514911bcbab75f1b87",
+   "note": "店长指定红框, 保留顶部DELUXE EDITION, crop34",
+   "platform": "PS",
+   "role": "P-fill",
+   "store": "007 First Light - 豪华版 (日语, 韩语, 简体中文, 繁体中文, 英语)",
+   "time": "2026-10-13T08:04:16"
   }
  }
 }
