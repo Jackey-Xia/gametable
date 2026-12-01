@@ -2559,6 +2559,16 @@ function gtBadgeOf(n,g){
   }
   var b=String(n||"").replace(/[（(]\d+[)）]\s*$/,"");
   if(!v)v=m[b];
+  /* 改158(2026-12-01 店主报障): 同商品多库存的裸数字序号(Hela鼠鼠奇旅1/2)角标继承 ——
+     封面已由 coverOf/stripSeqAnyCover 回退到基础名正常显示, 角标也必须跟随。
+     判据: 必须确认为多行合并组(g._grp.length>1, 即 dupOf 判定出的同商品多库存),
+     且基础名在角标表/封面表真实存在。单行独立作品(拳皇97)不满足, 防误伤。 */
+  if(!v && g && g._grp && g._grp.length>1 && typeof stripSeqAnyCover==="function"){
+    var base=stripSeqAnyCover(n);
+    if(base && base!==n && base!==b && (m[base] || (typeof COVERS!=="undefined" && COVERS[base]))){
+      v=m[base];
+    }
+  }
   /* 规则：角标必须跟随封面 —— 凡有封面图(COVERS)的 PS 系商品，若无静态角标则按 host 三分法兜底，确保「有图必有角标」 */
   if(!v && g && g.hs && (typeof COVERS!=="undefined"&&(COVERS[n]||COVERS[b]))){
     var hs=g.hs, ps5=hs.indexOf("PS5")>=0, ps4=hs.indexOf("PS4")>=0;
