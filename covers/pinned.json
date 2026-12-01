@@ -1,7 +1,8 @@
 {
  "_meta": {
   "count": 1151,
-  "updated": "2026-12-01T14:07:49"
+  "rule": "人工确认过的封面永久锁死: 改名可重挂, 图片绝不删除",
+  "updated": "2026-12-01T14:19:27"
  },
  "locks": {
   "p0001": {
@@ -15135,7 +15136,7 @@
    "en": "Hela：of Mice & Magic",
    "file": "covers/rcaff0556743fc.jpg",
    "md5": "aff0556743fc8e35b2ed0ab1e18eaa4e",
-   "note": "港服官方PORTRAIT_BANNER竖版(1400x2100)顶对齐裁3:4; 白色HELA艺术字+背绿背包白鼠完整; 店主B上线 2026-12-01",
+   "note": "★人工锁死沿用(锁p1163, 英文名一致)",
    "platform": "PS",
    "role": "P-top",
    "store": "PS Store HK",
