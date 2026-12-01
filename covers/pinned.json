@@ -1,8 +1,8 @@
 {
  "_meta": {
-  "count": 1149,
+  "count": 1150,
   "rule": "人工确认过的封面永久锁死: 改名可重挂, 图片绝不删除",
-  "updated": "2026-12-01T07:06:40"
+  "updated": "2026-12-01T15:21:45+0800"
  },
  "locks": {
   "p0001": {
@@ -15128,6 +15128,19 @@
    "role": "P-fill",
    "store": "007 First Light - 豪华版 (日语, 韩语, 简体中文, 繁体中文, 英语)",
    "time": "2026-10-13T08:04:16"
+  },
+  "p1162": {
+   "cn": [
+    "永恒传说（重置版）"
+   ],
+   "en": "Tales of Eternia Remastered",
+   "file": "covers/rc947e7cc5676a.jpg",
+   "md5": "947e7cc5676a22a9f6df9136c79f4ca4",
+   "note": "港服官方PORTRAIT_BANNER竖版(1400x2100)居中裁3:4; REMASTERED重置版(非第2组DELUXE EDITION豪华版); Tales of Eternia标题+角色群完整; 店主A上线 2026-12-01",
+   "platform": "PS",
+   "role": "P-center",
+   "store": "PS Store HK",
+   "time": "2026-12-01T15:21:45+0800"
   }
  }
 }
