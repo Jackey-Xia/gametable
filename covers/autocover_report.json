@@ -1,17 +1,11 @@
 {
- "time": "2026-12-01T07:06:41",
+ "time": "2026-12-01T07:23:22",
  "added": [],
- "pending": [
-  {
-   "name": "永恒传说（重置版）",
-   "reason": "匹配有歧义或无命中",
-   "top": "Tales of Eternia Remastered 提升LV+5　(2) (中日英韩文版) (0.85 vs 0.85)"
-  }
- ],
+ "pending": [],
  "errors": [],
  "stats": {
   "total": 1293,
-  "covered": 1376,
-  "pending_open": 1
+  "covered": 1377,
+  "pending_open": 0
  }
 }
