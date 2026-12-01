@@ -1,11 +1,21 @@
 {
- "time": "2026-12-01T04:01:25",
- "added": [],
+ "time": "2026-12-01T04:11:01",
+ "added": [
+  {
+   "name": "Hela鼠鼠奇旅",
+   "product": "HP0101-PPSA15855_00-METALGEARSOLID03",
+   "storeName": "METAL GEAR SOLID 3: Snake Eater - Master Collection Version PS4 & PS5 (日语, 英语)",
+   "score": 0.85,
+   "file": "covers/ac20b02eb47ea9o.jpg",
+   "role": "P",
+   "bytes": 90977
+  }
+ ],
  "pending": [],
  "errors": [],
  "stats": {
-  "total": 1291,
-  "covered": 1375,
+  "total": 1292,
+  "covered": 1376,
   "pending_open": 0
  }
 }
