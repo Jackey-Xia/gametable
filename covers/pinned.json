@@ -1,8 +1,8 @@
 {
  "_meta": {
-  "count": 1150,
+  "count": 1151,
   "rule": "人工确认过的封面永久锁死: 改名可重挂, 图片绝不删除",
-  "updated": "2026-12-01T10:16:01"
+  "updated": "2026-12-01T18:20:59+0800"
  },
  "locks": {
   "p0001": {
@@ -15141,6 +15141,19 @@
    "role": "P-fill",
    "store": "007 First Light - 豪华版 (日语, 韩语, 简体中文, 繁体中文, 英语)",
    "time": "2026-10-13T08:04:16"
+  },
+  "p1163": {
+   "cn": [
+    "Hela鼠鼠奇旅"
+   ],
+   "en": "Hela：of Mice & Magic",
+   "file": "covers/rcaff0556743fc.jpg",
+   "md5": "aff0556743fc8e35b2ed0ab1e18eaa4e",
+   "note": "港服官方PORTRAIT_BANNER竖版(1400x2100)顶对齐裁3:4; 白色HELA艺术字+背绿背包白鼠完整; 店主B上线 2026-12-01",
+   "platform": "PS",
+   "role": "P-top",
+   "store": "PS Store HK",
+   "time": "2026-12-01T18:20:59+0800"
   }
  }
 }
