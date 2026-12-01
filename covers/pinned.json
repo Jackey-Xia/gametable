@@ -1,8 +1,7 @@
 {
  "_meta": {
   "count": 1151,
-  "rule": "人工确认过的封面永久锁死: 改名可重挂, 图片绝不删除",
-  "updated": "2026-12-01T14:02:59"
+  "updated": "2026-12-01T14:07:49"
  },
  "locks": {
   "p0001": {
@@ -15129,7 +15128,9 @@
   },
   "p1163": {
    "cn": [
-    "Hela鼠鼠奇旅"
+    "Hela鼠鼠奇旅",
+    "Hela鼠鼠奇旅1",
+    "Hela鼠鼠奇旅2"
    ],
    "en": "Hela：of Mice & Magic",
    "file": "covers/rcaff0556743fc.jpg",
