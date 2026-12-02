@@ -1,8 +1,8 @@
 {
  "_meta": {
-  "count": 1151,
+  "count": 1152,
   "rule": "人工确认过的封面永久锁死: 改名可重挂, 图片绝不删除",
-  "updated": "2026-12-02T11:32:28"
+  "updated": "2026-12-02T19:36:22+0800"
  },
  "locks": {
   "p0001": {
@@ -15156,6 +15156,19 @@
    "role": "P-fill",
    "store": "007 First Light - 豪华版 (日语, 韩语, 简体中文, 繁体中文, 英语)",
    "time": "2026-10-13T08:04:16"
+  },
+  "p1164": {
+   "cn": [
+    "金刚：绝境求生"
+   ],
+   "en": "Kong：Survivor Instinct",
+   "file": "covers/rcf9bbd7549971.jpg",
+   "md5": "f9bbd754997129b60fd785af27fb448a",
+   "note": "港服官方MASTER方图(1400x1400)居中裁满铺; KONG标志+中文副标题+金刚+人物完整; 店主E上线 2026-12-02",
+   "platform": "PS",
+   "role": "M-center",
+   "store": "PS Store HK",
+   "time": "2026-12-02T19:36:22+0800"
   }
  }
 }
