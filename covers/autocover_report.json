@@ -1,17 +1,11 @@
 {
- "time": "2026-12-03T16:02:28",
+ "time": "2026-12-03T16:06:10",
  "added": [],
- "pending": [
-  {
-   "name": "时间旅者：重生曙光（完整版）",
-   "reason": "匹配有歧义或无命中",
-   "top": "Cronos: The New Dawn (日语, 韩语, 简体中文, 繁体中文, 英语) (0.85 vs 0.85)"
-  }
- ],
+ "pending": [],
  "errors": [],
  "stats": {
   "total": 1297,
-  "covered": 1382,
-  "pending_open": 1
+  "covered": 1383,
+  "pending_open": 0
  }
 }
