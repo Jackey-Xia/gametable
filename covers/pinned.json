@@ -1,8 +1,8 @@
 {
  "_meta": {
-  "count": 1153,
+  "count": 1154,
   "rule": "人工确认过的封面永久锁死: 改名可重挂, 图片绝不删除",
-  "updated": "2026-12-03T03:11:58"
+  "updated": "2026-12-03T11:21:40+0800"
  },
  "locks": {
   "p0001": {
@@ -15182,6 +15182,19 @@
    "role": "P-fill",
    "store": "007 First Light - 豪华版 (日语, 韩语, 简体中文, 繁体中文, 英语)",
    "time": "2026-10-13T08:04:16"
+  },
+  "p1166": {
+   "cn": [
+    "守墓人1（完整版）"
+   ],
+   "en": "Graveyard Keeper（Last Journey Edition）",
+   "file": "covers/rcb064bb7d0f91.jpg",
+   "md5": "b064bb7d0f916518ddd5aacdc2a23a4e",
+   "note": "港服官方 Last Journey Edition 专属方图(1400x1400)居中裁3:4; E方案整体右移E2(左边界50)保字母G完整+驴子骷髅; 店主E2上线 2026-12-03",
+   "platform": "PS",
+   "role": "M-center",
+   "store": "PS Store HK",
+   "time": "2026-12-03T11:21:40+0800"
   }
  }
 }
