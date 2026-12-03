@@ -1781,6 +1781,25 @@ function dispOf(g,merged,PSnames){
       }
     }
   }
+  /* 改174: 同商品不同发售地区(如 巨人杀手：暗黑之潮 日版1 / 港版2)按店主规则分开陈列,
+     WPS 手写的尾部裸数字是排序号、不是作品序号, 前端不展示。
+     判据(保守): ①尾部 1~30 裸数字; ②库内存在同基础名的兄弟行;
+                 ③英文名(去括号归一化)一致或任一方未填(WPS 合并格继承); ④剥完不撞库内真名。
+     真续作(生化危机5/6、纪念碑谷1/2)英文名不同, 不会命中; 地区相同的多库存已被 merged 分支处理。 */
+  if(!base){
+    const mm=g.name.match(/^(.{2,}\D)(\d{1,2})$/);
+    if(mm&&parseInt(mm[2],10)<=30){
+      const pre=mm[1];
+      const esc=pre.replace(/[.*+?^${}()|[\]\\]/g,"\\$&");
+      const sibs=PS.filter(p=>p!==g&&new RegExp("^"+esc+"\\d{1,2}$").test(p.name));
+      if(sibs.length){
+        const eb=enBase(g.en||"");
+        if(!eb||sibs.every(a=>{const ae=enBase(a.en||"");return !ae||ae===eb;})){
+          if(!(pre in PSnames))base=pre;
+        }
+      }
+    }
+  }
   if(base&&!PSnames[base]&&(!MERGE_EXCLUDE.some(x=>base.indexOf(x)===0)||isForceMerge(base)))return base;
   return null;
 }
