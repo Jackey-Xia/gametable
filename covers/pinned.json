@@ -1,8 +1,8 @@
 {
  "_meta": {
-  "count": 1152,
+  "count": 1153,
   "rule": "人工确认过的封面永久锁死: 改名可重挂, 图片绝不删除",
-  "updated": "2026-12-03T03:10:43"
+  "updated": "2026-12-03T11:10:44+0800"
  },
  "locks": {
   "p0001": {
@@ -15169,6 +15169,19 @@
    "role": "P-fill",
    "store": "007 First Light - 豪华版 (日语, 韩语, 简体中文, 繁体中文, 英语)",
    "time": "2026-10-13T08:04:16"
+  },
+  "p1165": {
+   "cn": [
+    "开拓者：正义之怒（年度版）"
+   ],
+   "en": "Pathfinder：Wrath of the Righteous（Game of the Year Edition）",
+   "file": "covers/rcd864eabb49b1.jpg",
+   "md5": "d864eabb49b17b09466f8b53afca66a3",
+   "note": "港服官方第1组 GAME OF THE YEAR EDITION 专属竖版(1400x2100)顶对齐裁3:4; 金色年度版横幅完整+Pathfinder logo+人脸; 第0组原版/第2组增强版勿用; 店主B上线 2026-12-03",
+   "platform": "PS",
+   "role": "P-top",
+   "store": "PS Store HK",
+   "time": "2026-12-03T11:10:44+0800"
   }
  }
 }
