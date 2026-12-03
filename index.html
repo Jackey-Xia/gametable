@@ -2588,6 +2588,29 @@ function gtBadgeOf(n,g){
       v=m[base];
     }
   }
+  /* 改176(2026-12-03 店主定稿): 同商品多库存角标自动继承共用。
+     上一轮只覆盖 mergeRows 合并成1卡的组(_grp.length>1); 但同商品不同发售地区拆多栏
+     (如 巨人杀手日版1/港版2、符文工房（1）(2))各自 _grp==1, WPS 新增库存行若未登记角标,
+     会漏到下方 host 三分法(hs 双平台→PS5/PS4)标错。这里在 PS 库找「同商品兄弟行」继承角标。
+     判据(与 dupOf 防误伤同源): stripSeqAnyCover 去掉尾部库存序号后同基础名;
+     英文名归一化一致或任一方为空(WPS 合并格继承行 en 空); 发售日一致或任一方为空;
+     且 MERGE_EXCLUDE 系列(最终幻想/虐杀原形等真续作)不继承。 */
+  if(!v && g && typeof stripSeqAnyCover==="function" && typeof enKey==="function"){
+    var nb=stripSeqAnyCover(n);
+    if(nb && nb!==n && !(typeof MERGE_EXCLUDE!=="undefined" && MERGE_EXCLUDE.some(function(x){return nb.indexOf(x)===0;}))){
+      var myen=enKey(g.en||""), mydate=String(g.date||"");
+      for(var pi=0; pi<(typeof PS!=="undefined" ? PS.length : 0); pi++){
+        var pb=PS[pi];
+        if(pb===g || !pb || pb.name===n)continue;
+        if(stripSeqAnyCover(pb.name)!==nb)continue;
+        var pen=enKey(pb.en||""), pdate=String(pb.date||"");
+        if(myen && pen && myen!==pen)continue;          /* 英文名都填且不同 = 真续作, 不继承 */
+        if(mydate && pdate && mydate!==pdate)continue;  /* 发售日都填且不同 = 真续作, 不继承 */
+        var pv=m[pb.name] || m[stripSeqTailCover(pb.name)];
+        if(pv){ v=pv; break; }
+      }
+    }
+  }
   /* 规则：角标必须跟随封面 —— 凡有封面图(COVERS)的 PS 系商品，若无静态角标则按 host 三分法兜底，确保「有图必有角标」 */
   if(!v && g && g.hs && (typeof COVERS!=="undefined"&&(COVERS[n]||COVERS[b]))){
     var hs=g.hs, ps5=hs.indexOf("PS5")>=0, ps4=hs.indexOf("PS4")>=0;
