@@ -1,11 +1,21 @@
 {
- "time": "2026-12-04T02:36:17",
- "added": [],
+ "time": "2026-12-04T03:30:17",
+ "added": [
+  {
+   "name": "疯狂出租车2",
+   "product": "EB1843-PPSA38307_00-0134929363735418",
+   "storeName": "疯狂出租车2 (日语, 韩语, 简体中文, 英语)",
+   "score": 0.8,
+   "file": "covers/ac12a6fe547e4ap34.jpg",
+   "role": "P-pad",
+   "bytes": 113026
+  }
+ ],
  "pending": [],
  "errors": [],
  "stats": {
-  "total": 1297,
-  "covered": 1383,
+  "total": 1298,
+  "covered": 1384,
   "pending_open": 0
  }
 }
