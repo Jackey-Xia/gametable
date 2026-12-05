@@ -2,7 +2,7 @@
  "_meta": {
   "count": 1157,
   "rule": "人工确认过的封面永久锁死: 改名可重挂, 图片绝不删除",
-  "updated": "2026-12-05T13:44:05+0800"
+  "updated": "2026-12-05T05:45:25"
  },
  "locks": {
   "p0001": {
@@ -15207,6 +15207,19 @@
    "store": "PS Store HK",
    "time": "2026-12-04T11:47:27+0800"
   },
+  "p1169": {
+   "cn": [
+    "魔法俏佳人：月光探索"
+   ],
+   "en": "Winx Club - Moonlight Quest",
+   "file": "covers/rcfeb741a261e4.jpg",
+   "md5": "feb741a261e4f939911fb0a7c603b6a4",
+   "note": "港服官方MASTER方图(1400x1400)居中裁满铺3:4; Winx Club艺术字+MOONLIGHT QUEST+红发仙子主体完整; 店主看A/B/C/D/E审核后选E上线 2026-12-05",
+   "platform": "PS",
+   "role": "M-fill",
+   "store": "PS Store HK",
+   "time": "2026-12-05T13:44:05+0800"
+  },
   "p_baki_blood_001": {
    "cn": [
     "范马刃牙：血之竞技场（完整版）"
@@ -15221,19 +15234,6 @@
    "role": "P-fill",
    "store": "007 First Light - 豪华版 (日语, 韩语, 简体中文, 繁体中文, 英语)",
    "time": "2026-10-13T08:04:16"
-  },
-  "p1169": {
-   "cn": [
-    "魔法俏佳人：月光探索"
-   ],
-   "en": "Winx Club - Moonlight Quest",
-   "file": "covers/rcfeb741a261e4.jpg",
-   "md5": "feb741a261e4f939911fb0a7c603b6a4",
-   "note": "港服官方MASTER方图(1400x1400)居中裁满铺3:4; Winx Club艺术字+MOONLIGHT QUEST+红发仙子主体完整; 店主看A/B/C/D/E审核后选E上线 2026-12-05",
-   "platform": "PS",
-   "role": "M-fill",
-   "store": "PS Store HK",
-   "time": "2026-12-05T13:44:05+0800"
   }
  }
 }
