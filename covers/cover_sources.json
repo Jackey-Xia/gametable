@@ -10758,6 +10758,15 @@
   "store": "Enchanted Portals (日语, 韩语, 简体中文, 英语)",
   "time": "2026-09-18T23:13:28"
  },
+ "魔法俏佳人：月光探索": {
+  "file": "covers/ac4780deac649dp34.jpg",
+  "source": "store_zh_hk",
+  "role": "P-pad",
+  "store": "Winx Club - Moonlight Quest (泰语, 日语, 韩语, 简体中文, 繁体中文, 英语)",
+  "time": "2026-12-05T05:38:50",
+  "note": "autocover 自动抓取 · 港服中文页（竖图 504x756 上下各裁 5.6%, 未识别到文字, 保守留边） · 版本: 标准版(商品名未标注,取标准版)",
+  "en": "Winx Club - Moonlight Quest"
+ },
  "魔法司书阿莉艾娜 七英杰之书": {
   "file": "covers/474a3d342d22_s.jpg",
   "note": "竖图原图直上(前端 96×128 裁切不遮挡文字/字母, 主体更大) · 原留边版 covers/rc5ae158864562.jpg",
