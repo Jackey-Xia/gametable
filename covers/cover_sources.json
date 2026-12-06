@@ -4551,6 +4551,15 @@
   "store": "",
   "time": "2026-09-18T21:52:18"
  },
+ "恐怖蜥蜴": {
+  "file": "covers/ac77df27b294d9p34.jpg",
+  "source": "store_zh_hk",
+  "role": "P-pad",
+  "store": "Terrible Lizards (日语, 简体中文, 英语)",
+  "time": "2026-12-06T10:23:32",
+  "note": "autocover 自动抓取 · 港服中文页（竖图 504x756 上下各裁 5.6%, 未识别到文字, 保守留边） · 版本: 标准版(商品名未标注,取标准版)",
+  "en": "Terrible Lizards"
+ },
  "恐惧轮回": {
   "file": "covers/ac4a1dc9367a58p34.jpg",
   "source": "store_zh_hk",
