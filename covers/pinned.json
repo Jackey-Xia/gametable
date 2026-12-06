@@ -2,7 +2,7 @@
  "_meta": {
   "count": 1159,
   "rule": "人工确认过的封面永久锁死: 改名可重挂, 图片绝不删除",
-  "updated": "2026-12-06T18:29:54+0800"
+  "updated": "2026-12-06T10:32:02"
  },
  "locks": {
   "p0001": {
@@ -15233,6 +15233,19 @@
    "store": "PS Store HK",
    "time": "2026-12-06T12:40:31+0800"
   },
+  "p1171": {
+   "cn": [
+    "恐怖蜥蜴"
+   ],
+   "en": "Terrible Lizards",
+   "file": "covers/rc4d7463720b55.jpg",
+   "md5": "4d7463720b5566286b4d97245761961a",
+   "note": "港服官方PORTRAIT_BANNER竖版(1400x2100)顶对齐裁3:4; TERRIBLE LIZARDS标题+蓝色撕裂边完整、蜥蜴主体完整; 店主看A/B/C/D/E审核后选B上线 2026-12-06",
+   "platform": "PS",
+   "role": "P-top",
+   "store": "PS Store HK",
+   "time": "2026-12-06T18:29:54+0800"
+  },
   "p_baki_blood_001": {
    "cn": [
     "范马刃牙：血之竞技场（完整版）"
@@ -15247,19 +15260,6 @@
    "role": "P-fill",
    "store": "007 First Light - 豪华版 (日语, 韩语, 简体中文, 繁体中文, 英语)",
    "time": "2026-10-13T08:04:16"
-  },
-  "p1171": {
-   "cn": [
-    "恐怖蜥蜴"
-   ],
-   "en": "Terrible Lizards",
-   "file": "covers/rc4d7463720b55.jpg",
-   "md5": "4d7463720b5566286b4d97245761961a",
-   "note": "港服官方PORTRAIT_BANNER竖版(1400x2100)顶对齐裁3:4; TERRIBLE LIZARDS标题+蓝色撕裂边完整、蜥蜴主体完整; 店主看A/B/C/D/E审核后选B上线 2026-12-06",
-   "platform": "PS",
-   "role": "P-top",
-   "store": "PS Store HK",
-   "time": "2026-12-06T18:29:54+0800"
   }
  }
 }
