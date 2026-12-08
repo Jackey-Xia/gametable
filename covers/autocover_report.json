@@ -1,11 +1,21 @@
 {
- "time": "2026-12-08T06:01:46",
- "added": [],
+ "time": "2026-12-08T06:33:16",
+ "added": [
+  {
+   "name": "月姬",
+   "product": "HP3279-CUSA47999_00-0072336018726995",
+   "storeName": "月姬 -A piece of blue glass moon- (日语, 简体中文, 繁体中文, 英语)",
+   "score": 0.85,
+   "file": "covers/ac5da24b3a60fbp34.jpg",
+   "role": "P-pad",
+   "bytes": 105929
+  }
+ ],
  "pending": [],
  "errors": [],
  "stats": {
-  "total": 1298,
-  "covered": 1388,
+  "total": 1299,
+  "covered": 1389,
   "pending_open": 0
  }
 }
