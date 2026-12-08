@@ -1,7 +1,7 @@
 {
  "_meta": {
-  "count": 1161,
-  "updated": "2026-12-08T13:03:05"
+  "count": 1162,
+  "updated": "2026-12-08T21:17:16+0800"
  },
  "locks": {
   "p0001": {
@@ -8266,8 +8266,7 @@
   },
   "p0632": {
    "cn": [
-    "永恒之链",
-    "永恒之光"
+    "永恒之链"
    ],
    "en": "Aeterna Lucis",
    "file": "covers/b813d3a80bf2_s.jpg",
@@ -15286,6 +15285,19 @@
    "role": "P-fill",
    "store": "007 First Light - 豪华版 (日语, 韩语, 简体中文, 繁体中文, 英语)",
    "time": "2026-10-13T08:04:16"
+  },
+  "p1174": {
+   "cn": [
+    "永恒之光"
+   ],
+   "en": "Aeterna Lucis",
+   "file": "covers/rc5c028c48cd9b.jpg",
+   "md5": "5c028c48cd9bb347ad6a93b8be3e83de",
+   "note": "港服官方PORTRAIT_BANNER竖版(1400x2100)居中裁3:4; AETERNA LUCIS标题+金发主角完整; 原共用锁p0632拆分,永恒之链保留旧图; 店主看A/B/C/D/E审核后选A上线 2026-12-08",
+   "platform": "PS",
+   "role": "P-top",
+   "store": "PS Store HK",
+   "time": "2026-12-08T21:17:16+0800"
   }
  }
 }
