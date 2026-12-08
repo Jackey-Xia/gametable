@@ -2,7 +2,7 @@
  "_meta": {
   "count": 1161,
   "rule": "人工确认过的封面永久锁死: 改名可重挂, 图片绝不删除",
-  "updated": "2026-12-08T14:42:18+0800"
+  "updated": "2026-12-08T06:43:33"
  },
  "locks": {
   "p0001": {
@@ -15259,6 +15259,19 @@
    "store": "PS Store HK",
    "time": "2026-12-06T19:02:49+0800"
   },
+  "p1173": {
+   "cn": [
+    "月姬"
+   ],
+   "en": "A Piece of Blue Glass Moon",
+   "file": "covers/rc56a803a7bdef.jpg",
+   "md5": "56a803a7bdef2543d1bedb11e9f2f567",
+   "note": "港服官方PORTRAIT_BANNER竖版(1400x2100)居中裁3:4; 月姫竖排标题+蓝发/金发两位主角完整; 店主看A/B/C/D/E审核后选A上线 2026-12-08",
+   "platform": "PS",
+   "role": "P-top",
+   "store": "PS Store HK",
+   "time": "2026-12-08T14:42:18+0800"
+  },
   "p_baki_blood_001": {
    "cn": [
     "范马刃牙：血之竞技场（完整版）"
@@ -15273,19 +15286,6 @@
    "role": "P-fill",
    "store": "007 First Light - 豪华版 (日语, 韩语, 简体中文, 繁体中文, 英语)",
    "time": "2026-10-13T08:04:16"
-  },
-  "p1173": {
-   "cn": [
-    "月姬"
-   ],
-   "en": "A Piece of Blue Glass Moon",
-   "file": "covers/rc56a803a7bdef.jpg",
-   "md5": "56a803a7bdef2543d1bedb11e9f2f567",
-   "note": "港服官方PORTRAIT_BANNER竖版(1400x2100)居中裁3:4; 月姫竖排标题+蓝发/金发两位主角完整; 店主看A/B/C/D/E审核后选A上线 2026-12-08",
-   "platform": "PS",
-   "role": "P-top",
-   "store": "PS Store HK",
-   "time": "2026-12-08T14:42:18+0800"
   }
  }
 }
