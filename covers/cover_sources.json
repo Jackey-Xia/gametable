@@ -6510,6 +6510,15 @@
   "store": "",
   "time": "2026-09-19T02:49:17"
  },
+ "永恒之光": {
+  "file": "covers/b813d3a80bf2_s.jpg",
+  "source": "manual",
+  "role": "P",
+  "store": "",
+  "time": "2026-12-08T13:03:05",
+  "note": "★人工锁死沿用(锁p0632, 近似匹配 0.75 《永恒之链》)",
+  "en": "Aeterna Lucis"
+ },
  "永恒之链": {
   "file": "covers/b813d3a80bf2_s.jpg",
   "note": "竖图原图直上(前端 96×128 裁切不遮挡文字/字母, 主体更大) · 原留边版 covers/rc3032b6b59b50.jpg",
