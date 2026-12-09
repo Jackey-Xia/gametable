@@ -44,10 +44,10 @@ def _inject_sw_cache(site_dir):
     print("sw.js CACHE 已按 v 派生:", cache_name)
 
 def _inject_versions(site_dir):
-    """改2026-11-22: 把 site/ver.json 的 v / data_v 写进 site/index.html 的
-    __GT_PAGE_VER / __GT_DATA_VER。这两个值前端用来判定"页面/数据是否过期",
-    必须与 ver.json 完全一致, 否则 gt-autorefresh 每会话都会判"发现新版本"
-    并空刷 1~3 次整页(实测 gt_vn=2)。"""
+    """改179: 把 site/ver.json 的 v / data_v / tb_v 写进 site/index.html 的
+    __GT_PAGE_VER / __GT_DATA_VER / __GT_TB_V。前两个用于版本自检;
+    tb_v 是 taobao.json 内容 md5, 前端首屏即可拿它作固定版本键请求链接表,
+    消除「ver.json 未回 -> fallback Date.now() -> 每次回访全量下 342KB」的竞态。"""
     import re as _re, json as _json, os as _os
     vp = _os.path.join(site_dir, "ver.json")
     hp = _os.path.join(site_dir, "index.html")
@@ -56,23 +56,31 @@ def _inject_versions(site_dir):
     _vj = _json.load(open(vp, encoding="utf-8"))
     v = str(_vj.get("v") or "").strip()
     dv = str(_vj.get("data_v") or v).strip()
+    tbv = str(_vj.get("tb_v") or "").strip()
     if not v or not dv:
         raise SystemExit("!! ver.json 缺少 v / data_v, 拒绝发布(否则前端版本自检失效)")
+    if not tbv:
+        raise SystemExit("!! ver.json 缺少 tb_v, 拒绝发布(淘宝表缓存版本键失效)")
     html = open(hp, encoding="utf-8").read()
-    cnt = {"data": 0, "page": 0}
+    cnt = {"data": 0, "page": 0, "tb": 0}
     def rep_data(m):
         cnt["data"] += 1
         return m.group(1) + dv + m.group(2)
     def rep_page(m):
         cnt["page"] += 1
         return m.group(1) + v + m.group(2)
+    def rep_tb(m):
+        cnt["tb"] += 1
+        return m.group(1) + tbv + m.group(2)
     html = _re.sub(r'(window\.__GT_DATA_VER=")[^"]*(")', rep_data, html)
     html = _re.sub(r'(window\.__GT_PAGE_VER=")[^"]*(")', rep_page, html)
-    if cnt["data"] != 1 or cnt["page"] != 1:
-        raise SystemExit("!! index.html 版本注入异常: DATA_VER=%d 次, PAGE_VER=%d 次 (各应恰好 1 次)"
-                         % (cnt["data"], cnt["page"]))
+    html = _re.sub(r'(window\.__GT_TB_V=")[^"]*(")', rep_tb, html)
+    if cnt["data"] != 1 or cnt["page"] != 1 or cnt["tb"] != 1:
+        raise SystemExit("!! index.html 版本注入异常: DATA_VER=%d 次, PAGE_VER=%d 次, TB_V=%d 次 (各应恰好 1 次)"
+                         % (cnt["data"], cnt["page"], cnt["tb"]))
     open(hp, "w", encoding="utf-8").write(html)
-    print("index.html 版本已注入: data_v=%s v=%s" % (dv, v))
+    print("index.html 版本已注入: data_v=%s v=%s tb_v=%s" % (dv, v, tbv))
+
 
 def _assert_sw_structure(site_dir):
     """改2026-11-23复核7: 固化「删 clear 安全」的全部前提 —— sw.js 三件套必须齐全。

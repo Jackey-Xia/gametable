@@ -113,7 +113,8 @@ self.addEventListener('fetch', function(e){
      重拉拿到的仍是 SW 陈旧副本 -> 新增链接"永久不更新"直至强刷(GTA6封面的同类坑)。
      与封面 manifest 同理强制直连最新。普通加载前端走 IDB 秒出根本不发此请求, 不影响老客速度。 */
   if(/(?:^|\/)taobao\.json$/.test(u.pathname)){
-    e.respondWith(fetch(req, {cache:'reload'})); return;
+    /* 改179: 前端用 tb_v(内容md5)作版本键, 允许 CDN 缓存; 链接变更 -> tb_v 变 -> URL 换 -> 自动破缓存 */
+    e.respondWith(fetch(req)); return;
   }
   var cc = req.headers.get('cache-control') || '';
   if(cc.indexOf('no-store') >= 0 || u.searchParams.has('_bg')){
