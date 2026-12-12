@@ -176,6 +176,16 @@ def _summary_write(text):
         print("!! job summary 写入失败（已忽略，不影响发布）: %s" % e)
 
 
+def _norm_index_fp(b):
+    """改180: 算 idx_v 前把首页里 window.__GT_TB_V="<内容md5>" 归一化为固定占位符。
+    tb_v 随 WPS 链接表变化而变, 与页面代码/文案无关; 归一化后链接同步不再扰动指纹,
+    首页其它字节变化(文案/逻辑/角标)照样变指纹, bump v 保护不失效。"""
+    import re as _re
+    s = b.decode("utf-8", "ignore")
+    s = _re.sub(r'(window\.__GT_TB_V=")[^"]*(")', r'\g<1>__GT_TB_V_NORM__\g<2>', s)
+    return s.encode("utf-8")
+
+
 def _assert_idx_bump(site_dir, base_dir):
     """改2026-11-23复核8: 防止「改了 index.html/sw.js 却没 bump v」(CACHE 由 v 派生的配套门禁)。
     ★两侧 hash 都取「注入后的最终产物」site/index.html + site/sw.js, 口径一致(产物才是老客拿到的字节)。
@@ -189,7 +199,9 @@ def _assert_idx_bump(site_dir, base_dir):
     sp = _os.path.join(site_dir, "sw.js")        # 注入后产物
     if not (_os.path.exists(hp) and _os.path.exists(sp)):
         raise SystemExit("!! idx_v 断言前置缺失: %s / %s" % (hp, sp))
-    idx_now = _hl.md5(open(hp, "rb").read()).hexdigest()[:12]
+    # 改180: tb_v(taobao.json 内容md5)内联在首页, 随 WPS 链接同步而变; 它不代表页面代码/文案,
+    # 不应扰动 idx_v 指纹(否则链接同步必撞「指纹变但 v 未 bump」门禁)。算指纹前统一归一化为占位符。
+    idx_now = _hl.md5(_norm_index_fp(open(hp, "rb").read())).hexdigest()[:12]
     sw_now = _hl.md5(open(sp, "rb").read()).hexdigest()[:12]
     vp = _os.path.join(site_dir, "ver.json")
     vj = _json.load(open(vp, encoding="utf-8"))
