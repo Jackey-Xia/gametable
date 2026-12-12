@@ -285,7 +285,7 @@ select{border:1px solid var(--line);border-radius:10px;padding:8px 8px;backgroun
 footer{margin-top:22px;padding:18px 16px 30px;text-align:center;color:#98a0ab;font-size:11.5px;background:#fff;border-top:1px solid var(--line)}
 footer b{color:#4b5563}
 .gt-tip{margin-top:6px;opacity:.75;font-size:12px}
-@media(max-width:640px){.gt-tip{max-width:215px;margin-left:0;margin-right:auto;text-align:left;line-height:1.55}}
+@media(max-width:640px){.gt-tip{max-width:175px;margin:6px auto 0;text-align:center;line-height:1.55}}
 
 /* 改67l: 小屏断点430→500px, 覆盖大屏手机(如Pro Max/安卓480dp)保证4筛选+重置同一行 */
 @media (max-width:500px){
@@ -324,17 +324,17 @@ footer b{color:#4b5563}
 <style>
 /* ===== 联系商家 悬浮按钮（置于返回顶部之上，避免重叠） ===== */
 .cta-fab{
-  position:fixed;right:16px;bottom:84px;z-index:60;
-  display:flex;align-items:center;gap:7px;
-  height:46px;padding:0 16px;border-radius:999px;
+  position:fixed;right:12px;bottom:84px;z-index:60;
+  display:flex;align-items:center;gap:5px;
+  height:36px;padding:0 10px;border-radius:999px;
   background:linear-gradient(135deg,#07c160,#06ad56);
-  color:#fff;font-size:14px;font-weight:700;line-height:1;
+  color:#fff;font-size:12px;font-weight:700;line-height:1;
   box-shadow:0 4px 16px rgba(7,193,96,.35);
   cursor:pointer;border:none;
   transition:transform .15s,box-shadow .15s;
 }
 .cta-fab:active{transform:scale(.95)}
-.cta-fab svg{width:18px;height:18px;fill:#fff}
+.cta-fab svg{width:14px;height:14px;fill:#fff}
 
 /* ===== 弹窗 ===== */
 .cta-mask{position:fixed;inset:0;background:rgba(15,23,42,.5);z-index:70;
@@ -1207,7 +1207,7 @@ if(m==="mem"||m==="ns"){document.documentElement.className+=" nohint";}})();
 <footer>
   <div><b>「夏天Jackey」PS数字版游戏</b></div>
   <div style="margin-top:4px">库存与价格请拍前与商家确认</div>
-  <div class="gt-tip">若下方加载提示消失后仍无内容出现，请静待10秒后刷新此网页</div>
+  <div class="gt-tip">若下方加载提示消失后仍无内容出现，请静待<b style="color:#e02020;font-weight:800">10</b>秒后刷新此网页</div>
 </footer>
 
 <button id="toTop" class="toTop" aria-label="跳到底部" title="跳到底部">↓ 跳到底部</button>
