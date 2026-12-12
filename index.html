@@ -54,7 +54,7 @@ input,select{font:inherit}
 /* 改40: 返回顶部悬浮按钮 */
 /* 改49: 返回顶部按钮带文字, 点击立即回顶 */
 /* 改107: 双向悬浮按钮 —— 下滑显示「↓ 跳到底部」, 上滑显示「↑ 返回顶部」 */
-.toTop{position:fixed;right:16px;bottom:28px;height:44px;padding:0 16px;border-radius:999px;background:var(--card);color:var(--brand);border:1px solid var(--line);box-shadow:0 2px 10px rgba(16,24,40,.18);font-size:13px;font-weight:700;line-height:1;display:flex;align-items:center;justify-content:center;gap:5px;white-space:nowrap;opacity:0;pointer-events:none;transform:translateY(8px);transition:opacity .25s,transform .25s;z-index:60}
+.toTop{position:fixed;right:12px;bottom:28px;height:36px;width:87px;padding:0;border-radius:999px;background:var(--card);color:var(--brand);border:1px solid var(--line);box-shadow:0 2px 10px rgba(16,24,40,.18);font-size:12px;font-weight:700;line-height:1;display:flex;align-items:center;justify-content:center;gap:5px;white-space:nowrap;opacity:0;pointer-events:none;transform:translateY(8px);transition:opacity .25s,transform .25s;z-index:60}
 .toTop.show{opacity:1;pointer-events:auto;transform:translateY(0)}
 .toTop:active{transform:scale(.94)}
 
