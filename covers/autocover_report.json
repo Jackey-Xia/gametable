@@ -1,25 +1,6 @@
 {
- "time": "2026-12-13T09:49:19",
- "added": [
-  {
-   "name": "磕磕绊绊圆舞曲",
-   "product": "UB1839-PPSA37818_00-0950324559600939",
-   "storeName": "磕磕绊绊圆舞曲 (日语, 韩语, 简体中文, 繁体中文, 英语)",
-   "score": 0.85,
-   "file": "covers/ac21a8d588bd1cp34.jpg",
-   "role": "P-pad",
-   "bytes": 78588
-  },
-  {
-   "name": "忍者棒球",
-   "product": "HP5035-PPSA39124_00-NINJABASEBALLMAN",
-   "storeName": "忍者棒球 LEAGUE-MAN Bases Loaded (日语, 韩语, 简体中文, 繁体中文, 英语)",
-   "score": 0.85,
-   "file": "covers/acd7579c1c375cp34.jpg",
-   "role": "P-pad",
-   "bytes": 147371
-  }
- ],
+ "time": "2026-12-13T09:54:47",
+ "added": [],
  "pending": [],
  "errors": [],
  "stats": {
