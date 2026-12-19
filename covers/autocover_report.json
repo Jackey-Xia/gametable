@@ -1,17 +1,11 @@
 {
- "time": "2026-12-19T12:10:21",
+ "time": "2026-12-19T12:48:44",
  "added": [],
- "pending": [
-  {
-   "name": "艾恩格朗特 回荡新声（豪华版）",
-   "reason": "匹配有歧义或无命中",
-   "top": ""
-  }
- ],
+ "pending": [],
  "errors": [],
  "stats": {
   "total": 1302,
-  "covered": 1393,
-  "pending_open": 1
+  "covered": 1392,
+  "pending_open": 0
  }
 }
