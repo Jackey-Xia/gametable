@@ -1,7 +1,8 @@
 {
  "_meta": {
   "count": 1164,
-  "updated": "2026-12-19T12:01:09"
+  "rule": "人工确认过的封面永久锁死: 改名可重挂, 图片绝不删除",
+  "updated": "2026-12-19T12:02:09"
  },
  "locks": {
   "p0001": {
@@ -11247,7 +11248,7 @@
    "en": "Echoes of Aincrad",
    "file": "covers/rc38028a704716.jpg",
    "md5": "38028a70471686de0a3a89f237af4e20",
-   "note": "竖图原图直上(前端 96×128 裁切不遮挡文字/字母, 主体更大) · 原留边版 covers/rc229255b0f1f5.jpg",
+   "note": "★人工锁死沿用(锁p0857, 近似匹配 0.95 《艾恩格朗特 回荡新声1》)",
    "platform": "PS",
    "role": "P",
    "store": "JP0700-PPSA22969_00-SWORDARTONLINEV0 (zh-Hans-HK)",
