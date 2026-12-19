@@ -8955,6 +8955,15 @@
   "store": "",
   "time": "2026-09-19T02:49:18"
  },
+ "艾恩格朗特 回荡新声": {
+  "file": "covers/rc38028a704716.jpg",
+  "source": "manual",
+  "role": "P",
+  "store": "JP0700-PPSA22969_00-SWORDARTONLINEV0 (zh-Hans-HK)",
+  "time": "2026-12-19T12:01:09",
+  "note": "★人工锁死沿用(锁p0857, 近似匹配 0.95 《艾恩格朗特 回荡新声1》)",
+  "en": "Echoes of Aincrad"
+ },
  "艾恩格朗特 回荡新声1": {
   "file": "covers/rc38028a704716.jpg",
   "note": "竖图原图直上(前端 96×128 裁切不遮挡文字/字母, 主体更大) · 原留边版 covers/rccf0de8790c8a.jpg",
