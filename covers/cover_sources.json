@@ -148,6 +148,24 @@
   "store": "",
   "time": "2026-09-19T02:49:15"
  },
+ "FIFA27/FC27/EA SPORTS 足球27（1）": {
+  "file": "covers/rcdb9266304b23.jpg",
+  "source": "manual",
+  "role": "M-fill",
+  "store": "",
+  "time": "2026-12-21T16:14:46",
+  "note": "★人工锁死沿用(锁p0012, 中文名一致)",
+  "en": "EA SPORTS FC™ 27"
+ },
+ "FIFA27/FC27/EA SPORTS 足球27（2）": {
+  "file": "covers/rcdb9266304b23.jpg",
+  "source": "manual",
+  "role": "M-fill",
+  "store": "",
+  "time": "2026-12-21T16:14:46",
+  "note": "★人工锁死沿用(锁p0012, 中文名一致)",
+  "en": "EA SPORTS FC™ 27"
+ },
  "GTA5/侠盗猎车手5/给他爱5": {
   "file": "covers/rc5df53ff6f6f7.jpg",
   "source": "manual",

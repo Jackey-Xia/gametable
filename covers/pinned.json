@@ -1,8 +1,7 @@
 {
  "_meta": {
   "count": 1165,
-  "rule": "人工确认过的封面永久锁死: 改名可重挂, 图片绝不删除",
-  "updated": "2026-12-21T16:08:48"
+  "updated": "2026-12-21T16:14:46"
  },
  "locks": {
   "p0001": {
@@ -155,9 +154,11 @@
   },
   "p0012": {
    "cn": [
-    "FIFA27/FC27/EA SPORTS 足球27"
+    "FIFA27/FC27/EA SPORTS 足球27",
+    "FIFA27/FC27/EA SPORTS 足球27（1）",
+    "FIFA27/FC27/EA SPORTS 足球27（2）"
    ],
-   "en": "",
+   "en": "EA SPORTS FC™ 27",
    "file": "covers/rcdb9266304b23.jpg",
    "md5": "19ae1e2d860ff84f688c6fe6a732b118",
    "note": "①店主审核: 改为不留边·3:4满填充版（原图 cache 504x504）",
