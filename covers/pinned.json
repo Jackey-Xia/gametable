@@ -1,7 +1,8 @@
 {
  "_meta": {
   "count": 1165,
-  "updated": "2026-12-21T07:26:37"
+  "rule": "人工确认过的封面永久锁死: 改名可重挂, 图片绝不删除",
+  "updated": "2026-12-21T07:27:33"
  },
  "locks": {
   "p0001": {
@@ -15006,7 +15007,7 @@
    "en": "Remothered：Red Nun's Legacy",
    "file": "covers/rc389abc520412.jpg",
    "md5": "389abc5204126301f21b9fc2182ba583",
-   "note": "港服官方PORTRAIT_BANNER竖版(1400x2100)居中裁3:4满铺; 完整保留红衣修女头饰+REMOTHERED logo+女主; 店主A上线 2026-11-28",
+   "note": "★人工锁死沿用(锁p1153, 英文名一致)",
    "platform": "PS",
    "role": "P-center",
    "store": "PS Store HK",
