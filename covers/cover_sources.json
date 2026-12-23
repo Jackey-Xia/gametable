@@ -10981,6 +10981,24 @@
   "store": "",
   "time": "2026-09-18T21:54:01"
  },
+ "麻布仔大冒险1": {
+  "file": "covers/ca4b25a1a13c_s.jpg",
+  "source": "manual",
+  "role": "P",
+  "store": "",
+  "time": "2026-12-23T09:24:50",
+  "note": "★人工锁死沿用(锁p1057, 近似匹配 0.92 《麻布仔大冒险》)",
+  "en": "Sackboy：A Big Adventure"
+ },
+ "麻布仔大冒险2": {
+  "file": "covers/ca4b25a1a13c_s.jpg",
+  "source": "manual",
+  "role": "P",
+  "store": "",
+  "time": "2026-12-23T09:24:50",
+  "note": "★人工锁死沿用(锁p1057, 近似匹配 0.92 《麻布仔大冒险》)",
+  "en": "Sackboy：A Big Adventure"
+ },
  "黄油猫": {
   "file": "covers/5954a7e4d3fd_s.jpg",
   "note": "竖图原图直上(前端 96×128 裁切不遮挡文字/字母, 主体更大) · 原留边版 covers/rc6d263dc7d0b4.jpg",
