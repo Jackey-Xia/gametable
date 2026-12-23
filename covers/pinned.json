@@ -1,7 +1,8 @@
 {
  "_meta": {
   "count": 1166,
-  "updated": "2026-12-23T09:24:50"
+  "rule": "人工确认过的封面永久锁死: 改名可重挂, 图片绝不删除",
+  "updated": "2026-12-23T09:45:54"
  },
  "locks": {
   "p0001": {
@@ -13859,7 +13860,7 @@
    "en": "Sackboy：A Big Adventure",
    "file": "covers/ca4b25a1a13c_s.jpg",
    "md5": "76a3d7e8760b4200ae6c0b41e54e3080",
-   "note": "竖图原图直上(前端 96×128 裁切不遮挡文字/字母, 主体更大) · 原留边版 covers/rc17836bfb712c.jpg",
+   "note": "★人工锁死沿用(锁p1057, 近似匹配 0.92 《麻布仔大冒险》)",
    "platform": "PS",
    "role": "P",
    "store": "",
