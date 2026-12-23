@@ -906,8 +906,10 @@ footer b{color:#4b5563}
 .gt-ar svg{display:block;width:7px;height:7px;stroke:currentColor}
 /* 改157e-begin: 电脑端(≥641px)详情入口改为游戏名右侧小胶囊（手机端绝对定位不变） */
 @media (min-width:641px){
-  .gt-hint{position:static;display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;min-width:58px;font-size:12px;line-height:1;font-weight:600;
-    color:#7c8698;background:#f1f4f9;border-radius:5px;padding:3px 8px;margin-left:8px;
+  /* 改187: 详情按钮靠名称行右端对齐(紧贴右侧价签/库存), 不再紧贴中文名 */
+  .gname{display:flex;align-items:flex-start;gap:8px}
+  .gt-hint{position:static;display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;min-width:58px;flex:0 0 auto;margin-left:auto;font-size:12px;line-height:1;font-weight:600;
+    color:#7c8698;background:#f1f4f9;border-radius:5px;padding:3px 8px;
     vertical-align:2px;z-index:auto}
   .gt-hint:hover{color:#3b74d1;background:#e8f0fb}
   /* 复核16: 等宽胶囊 + 极淡横杠占位。min-width:58px 保证有/无详情两态同宽(换行一致);
