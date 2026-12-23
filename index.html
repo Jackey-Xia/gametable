@@ -2215,7 +2215,7 @@ try{ gtLoadCoversInit(); }catch(e){ try{gtLoadTabCovers("ps");}catch(e2){} }
 /* 改130-begin: 淘宝下单直链 —— 链接表 taobao.json(中文名/英文名为 key), 未配置的不显示按钮 */
 var TB={},TB_N=0;
 function tbKey(s){return String(s||"").toLowerCase().replace(/[\s　]/g,"").replace(/[（）()【】\[\]{}<>：:·•,，.。、;；!！?？'"“”‘’\-—_/\\|+=*#@&$%^~]/g,"");}
-function tbCut(s){return String(s||"").replace(/（[^（）]*）\s*$/g,"").replace(/\([^()]*\)\s*$/g,"");}
+function tbCut(s){var t=String(s||""),m=t.match(/[（(]([^（）()]*)[）)]\s*$/);/* 改186: 仅允许剥纯库存序号括注（1）/(2), 版本/地区括注禁剥, 防跨版本串链到标准版链接 */return(m&&/^\d+$/.test(m[1]))?t.slice(0,t.length-m[0].length):t;}
 function tbUrl(g){
   if(!g)return "";
   var en=g.en||"",nm=g._disp||g.name||"";
