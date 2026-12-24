@@ -10852,12 +10852,12 @@
   "time": "2026-09-18T23:13:39"
  },
  "魔女之泉R": {
-  "file": "covers/ac369b69ef1e2dp34.jpg",
+  "file": "covers/rc19db38fef987.jpg",
   "source": "store_zh_hk",
   "role": "P",
   "store": "魔女之泉R (日语, 韩语, 简体中文, 繁体中文, 英语)",
-  "time": "2026-12-24T23:47:01+0800",
-  "note": "港服官方 PORTRAIT_BANNER(504x672 上下各裁5.6% 保守留边) 保留; 补 manifest_ps key + 人工锁 p1179; 店主审核选A上线",
+  "time": "2026-12-25T00:15:24+0800",
+  "note": "港服官方 PORTRAIT_BANNER(1400x2100) 等比满铺顶对齐裁底84px(504x672), 去A版灰边且「魔女之泉R」标题完整; 店主审核改选B上线",
   "en": "WitchSpring R - The Story of Pieberry"
  },
  "魔女祇兵": {
