@@ -1,8 +1,8 @@
 {
  "_meta": {
-  "count": 1166,
+  "count": 1167,
   "rule": "人工确认过的封面永久锁死: 改名可重挂, 图片绝不删除",
-  "updated": "2026-12-24T15:35:16"
+  "updated": "2026-12-24T23:47:01+0800"
  },
  "locks": {
   "p0001": {
@@ -15360,6 +15360,21 @@
    "role": "P-fill",
    "store": "007 First Light - 豪华版 (日语, 韩语, 简体中文, 繁体中文, 英语)",
    "time": "2026-10-13T08:04:16"
+  },
+  "p1179": {
+   "cn": [
+    "魔女之泉R"
+   ],
+   "en": "WitchSpring R - The Story of Pieberry",
+   "file": "covers/ac369b69ef1e2dp34.jpg",
+   "md5": "c5da6eb5a526e937c79365cd6734c9d0",
+   "note": "魔女之泉R 封面新增: 港服官方 PORTRAIT_BANNER(ID HP8613-PPSA22914_00-0214997861661133) 自动留边版 covers/ac369b69ef1e2dp34.jpg 保留, 补 manifest_ps key 与人工锁, 店主选A上线 2026-12-24T23:47:01+0800",
+   "platform": "PS",
+   "role": "P",
+   "store": "魔女之泉R (日语, 韩语, 简体中文, 繁体中文, 英语)",
+   "time": "2026-12-24T23:47:01+0800",
+   "manual": true,
+   "id": "HP8613-PPSA22914_00-0214997861661133"
   }
  }
 }
