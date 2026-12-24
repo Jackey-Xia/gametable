@@ -1,7 +1,8 @@
 {
  "_meta": {
   "count": 1167,
-  "updated": "2026-12-24T17:38:54"
+  "rule": "人工确认过的封面永久锁死: 改名可重挂, 图片绝不删除",
+  "updated": "2026-12-24T17:54:19"
  },
  "locks": {
   "p0001": {
@@ -9784,7 +9785,7 @@
    "en": "Resident Evil：Revelations 2（Deluxe Edition）",
    "file": "covers/rc8138874971fb.jpg",
    "md5": "8138874971fb42d93c67b9b561adbd72",
-   "note": "批量3: 店主批复终版",
+   "note": "★人工锁死沿用(锁p0747, 中文名一致)",
    "platform": "PS",
    "role": "M-pad",
    "store": "",
