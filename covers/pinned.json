@@ -1,8 +1,8 @@
 {
  "_meta": {
-  "count": 1167,
+  "count": 1168,
   "rule": "人工确认过的封面永久锁死: 改名可重挂, 图片绝不删除",
-  "updated": "2026-12-28T03:51:46"
+  "updated": "2026-12-28T12:05:16+0800"
  },
  "locks": {
   "p0001": {
@@ -15380,6 +15380,21 @@
    "role": "P-fill",
    "store": "007 First Light - 豪华版 (日语, 韩语, 简体中文, 繁体中文, 英语)",
    "time": "2026-10-13T08:04:16"
+  },
+  "p1180": {
+   "cn": [
+    "足球经理2027"
+   ],
+   "en": "Football Manager 27",
+   "file": "covers/rc946c0b220bb8.jpg",
+   "id": "EP0177-PPSA37048_00-FOOTBALLMAN27GBL",
+   "manual": true,
+   "md5": "946c0b220bb89a74cd6ac0f47bf305b2",
+   "note": "足球经理2027 封面新增: 港服官方 PORTRAIT_BANNER(ID EP0177-PPSA37048_00-FOOTBALLMAN27GBL) 满铺顶对齐裁底84px, 保留UEFA条与FOOTBALL MANAGER 27 Console完整标题(同FM26口径); 店主选A上线 2026-12-28T12:05:16+0800",
+   "platform": "PS",
+   "role": "P",
+   "store": "足球经理27主机版 (日语, 韩语, 简体中文, 英语)",
+   "time": "2026-12-28T12:05:16+0800"
   }
  }
 }

@@ -11330,5 +11330,13 @@
   "source": "manual",
   "store": "",
   "time": "2026-09-19T02:49:19"
+ },
+ "足球经理2027": {
+  "file": "covers/rc946c0b220bb8.jpg",
+  "note": "港服官方 PORTRAIT_BANNER(1400x2100) 等比满铺顶对齐裁底84px, 保留UEFA条与完整标题(同FM26口径); 店主审核选A上线",
+  "role": "P",
+  "source": "manual",
+  "store": "足球经理27主机版 (日语, 韩语, 简体中文, 英语)",
+  "time": "2026-12-28T12:05:16+0800"
  }
 }
