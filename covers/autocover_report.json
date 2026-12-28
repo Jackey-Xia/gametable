@@ -1,11 +1,17 @@
 {
- "time": "2026-12-28T03:25:04",
+ "time": "2026-12-28T03:51:46",
  "added": [],
- "pending": [],
+ "pending": [
+  {
+   "name": "足球经理2027",
+   "reason": "匹配有歧义或无命中",
+   "top": ""
+  }
+ ],
  "errors": [],
  "stats": {
-  "total": 1304,
+  "total": 1305,
   "covered": 1405,
-  "pending_open": 0
+  "pending_open": 1
  }
 }
