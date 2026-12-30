@@ -1034,16 +1034,32 @@ img.gt-badge,
 #memFee .mf-rate td.mf-cert,#memFee .mf-rate td.mf-play,#memFee .mf-rate td.mf-term{font-weight:700;line-height:1.45}
 #memFee .mf-rate td.mf-dep{width:40px;font-weight:800;color:#0f766e;white-space:nowrap}
 #memFee .mf-rate td.mf-remark{text-align:left;width:250px;font-size:11px;line-height:1.6}
+/* A/B/C/D 四行等高（与 A/B 行高一致 66px） */
+#memFee .mf-rate td{height:66px}
+/* 说明段落前的 · 与整段文字垂直居中 */
 #memFee .mf-list{list-style:none;padding-left:0}
 #memFee .mf-list li{position:relative;margin:7px 0 7px 0;padding-left:15px;line-height:1.75}
-#memFee .mf-list li::before{content:"·";position:absolute;left:2px;top:0;font-size:16px;font-weight:800;color:#374151;line-height:1.5}
+#memFee .mf-list li::before{content:"·";position:absolute;left:1px;top:50%;transform:translateY(-50%);font-size:18px;font-weight:800;color:#374151;line-height:1}
 #memFee .mf-list li b{color:inherit}
+/* 注意事项下方留白与卡片间距(14px)一致 */
+#memFee .mf-page{padding-bottom:0}
+body:has(#tabMEM.on) main.wrap{padding-bottom:0}
+body:has(#tabMEM.on) footer{margin-top:14px}
+/* hero 四行说明：桌面与手机统一间距（margin-top 15px / line-height 28px），左对齐 */
+.hero.tmem .memhead-sub{margin-top:15px;line-height:28px}
+.hero.tmem .memhead-perm{margin-top:0;line-height:28px}
 @media(max-width:640px){
-  #memFee .mf-page{padding:0 8px 24px}
+  #memFee .mf-page{padding:0 8px 0}
   #memFee .mf-rate{min-width:820px}
   #memFee .mf-ratebar{font-size:11.5px;padding:10px 6px}
   #memFee .mf-rate-swipe{display:block}
   #memFee .mf-card{padding:12px}
+  .hero.tmem .memhead-sub{margin-top:15px;line-height:28px}
+  .hero.tmem .memhead-perm{line-height:28px}
+}
+@media(max-width:359px){
+  .hero.tmem .memhead-sub{margin-top:8px;line-height:20px;font-size:11.5px}
+  .hero.tmem .memhead-perm{line-height:20px;font-size:11.5px}
 }
 </style></head>
 <body>
@@ -1195,7 +1211,7 @@ if(m==="mem"||m==="ns"){document.documentElement.className+=" nohint";}})();
         </tr>
         <tr>
           <td class="mf-plan">D</td>
-          <td class="mf-cert">非认证</td>
+          <td class="mf-cert">可认证</td>
           <td class="mf-fee">598元/12张</td>
           <td class="mf-play">全部<br>(含首发)</td>
           <td class="mf-p1">1元</td>
