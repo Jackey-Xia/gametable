@@ -1004,7 +1004,48 @@ img.gt-badge,
   .gcard .gcover img.gt-badge,.gt-dcov img.gt-badge{height:12px!important;left:4px;bottom:4px}
 }
 </style>
-</head>
+<style id="mf-rate-review-css">
+#memFee .mf-rate-card{padding:0;overflow:hidden;background:#fff}
+#memFee .mf-ratebar{background:#111827;color:#fff;padding:12px 8px;text-align:center;font-size:14px;font-weight:800;letter-spacing:.2px;white-space:nowrap}
+#memFee .mf-ratebar em{color:#ff3b30;font-style:normal;font-weight:900}
+#memFee .mf-rate-swipe{display:none;font-size:11px;color:#6b7280;text-align:center;padding:5px 0;background:#f8fafc;border-bottom:1px solid #e7eaf0}
+#memFee .mf-rate-wrap{overflow-x:auto;background:#fff}
+#memFee .mf-rate{border-collapse:collapse;width:100%;min-width:740px;font-size:11.5px;line-height:1.45;margin:0;table-layout:fixed}
+#memFee .mf-rate th,#memFee .mf-rate td{border:1px solid #cfd5df;border-spacing:0;background:#fff;padding:6px 4px;text-align:center;vertical-align:middle;white-space:normal;position:static;overflow-wrap:break-word}
+#memFee .mf-rate th{background:#eceff4;color:#1f2937;font-size:11.5px;font-weight:700;white-space:nowrap}
+#memFee .mf-rate th:nth-child(1){width:40px}
+#memFee .mf-rate th:nth-child(2){width:34px}
+#memFee .mf-rate th:nth-child(3){width:62px}
+#memFee .mf-rate th:nth-child(4){width:78px}
+#memFee .mf-rate th:nth-child(5){width:58px}
+#memFee .mf-rate th:nth-child(6){width:52px}
+#memFee .mf-rate th:nth-child(7){width:70px}
+#memFee .mf-rate th:nth-child(8){width:66px}
+#memFee .mf-rate th:nth-child(9){width:40px}
+#memFee .mf-rate th:nth-child(10){width:250px}
+#memFee .mf-rate td.mf-grp{width:40px;background:#eceff4;font-weight:800;font-size:14px;letter-spacing:1px;white-space:nowrap}
+#memFee .mf-rate td.mf-plan{font-weight:800;font-size:13px;width:34px}
+#memFee .mf-rate td.mf-cert{width:62px}
+#memFee .mf-rate td.mf-fee{width:78px;font-weight:800;color:#1d6fe0;white-space:nowrap}
+#memFee .mf-rate td.mf-play{width:58px}
+#memFee .mf-rate td.mf-p1{width:52px;color:#c0392b;font-weight:800;white-space:nowrap}
+#memFee .mf-rate td.mf-term{width:70px}
+#memFee .mf-rate td.mf-qty{width:66px}
+#memFee .mf-rate td.mf-cert,#memFee .mf-rate td.mf-play,#memFee .mf-rate td.mf-term{font-weight:700;line-height:1.45}
+#memFee .mf-rate td.mf-dep{width:40px;font-weight:800;color:#0f766e;white-space:nowrap}
+#memFee .mf-rate td.mf-remark{text-align:left;width:250px;font-size:11px;line-height:1.6}
+#memFee .mf-list{list-style:none;padding-left:0}
+#memFee .mf-list li{position:relative;margin:7px 0 7px 0;padding-left:15px;line-height:1.75}
+#memFee .mf-list li::before{content:"·";position:absolute;left:2px;top:0;font-size:16px;font-weight:800;color:#374151;line-height:1.5}
+#memFee .mf-list li b{color:inherit}
+@media(max-width:640px){
+  #memFee .mf-page{padding:0 8px 24px}
+  #memFee .mf-rate{min-width:820px}
+  #memFee .mf-ratebar{font-size:11.5px;padding:10px 6px}
+  #memFee .mf-rate-swipe{display:block}
+  #memFee .mf-card{padding:12px}
+}
+</style></head>
 <body>
 <!-- 改123a -->
 <style id="gt-hint-early">/* 直接带 ?tab=mem / ?tab=ns 打开时, 第一帧就不要显示加载提示条 */
@@ -1035,11 +1076,6 @@ if(m==="mem"||m==="ns"){document.documentElement.className+=" nohint";}})();
   <div class="memhead-sub">全首发游戏 · 全奖杯DLC<br>VX终身售后群，不跑路不Ban机</div>
   <div class="memhead-perm">◆ 非认证：用卖家账号游玩（无存档无奖杯）</div>
   <div class="memhead-perm">◆ 可认证：用买家账号游玩（有存档有奖杯）</div>
-  <div class="memhead-chips">
-    <span class="memhead-chip">租赁数量 <b>1 个 / 次</b></span>
-    <span class="memhead-chip">租赁押金 <b>免押</b></span>
-    <span class="memhead-chip">租赁周期 <b>7 天 / 不限时</b></span>
-  </div>
 </div>
   
   
@@ -1115,91 +1151,78 @@ if(m==="mem"||m==="ns"){document.documentElement.className+=" nohint";}})();
   </section>
 
   <!-- 资费 -->
-  <template id="memFeeTpl"><div id="memFee"><div class="mf-page"><div class="mf-card mf-t-blue">
-    <h2><span class="mf-tag">周租会员</span> <span>方案 A · B · C · D</span> <span class="mf-hl">（限时 7 天，到期可续）</span></h2>
-    <div class="mf-lead">按「游戏发售时间」分档，可补差升级。</div>
-    <div class="mf-tw">
-      <table>
-        <tr><th>方案</th><th>租赁版本</th><th>会员费</th><th>可玩游戏</th><th>会员价</th><th>租期</th></tr>
-        <tr><td rowspan="2"><span class="mf-badge">A</span></td><td class="mf-cert">非认证</td><td class="mf-fee">78元/年</td><td>发售 &gt; 24 个月</td><td class="mf-p1">1元</td><td>7 天</td></tr>
-        <tr><td class="mf-cert">可认证</td><td class="mf-fee">128元/年</td><td>发售 &gt; 24 个月</td><td class="mf-p1">2元</td><td>7 天</td></tr>
-        <tr><td rowspan="2"><span class="mf-badge">B</span></td><td class="mf-cert">非认证</td><td class="mf-fee">128元/年</td><td>发售 &gt; 12 个月</td><td class="mf-p1">1元</td><td>7 天</td></tr>
-        <tr><td class="mf-cert">可认证</td><td class="mf-fee">198元/年</td><td>发售 &gt; 12 个月</td><td class="mf-p1">2元</td><td>7 天</td></tr>
-        <tr><td rowspan="2"><span class="mf-badge">C</span></td><td class="mf-cert">非认证</td><td class="mf-fee">258元/年</td><td>发售 &gt; 6 个月</td><td class="mf-p1">1元</td><td>7 天</td></tr>
-        <tr><td class="mf-cert">可认证</td><td class="mf-fee">398元/年</td><td>发售 &gt; 6 个月</td><td class="mf-p1">2元</td><td>7 天</td></tr>
-        <tr><td rowspan="2"><span class="mf-badge">D</span></td><td class="mf-cert">非认证</td><td class="mf-fee">358元/年</td><td>发售 &gt; 3 个月</td><td class="mf-p1">1元</td><td>7 天</td></tr>
-        <tr><td class="mf-cert">可认证</td><td class="mf-fee">498元/年</td><td>发售 &gt; 3 个月</td><td class="mf-p1">2元</td><td>7 天</td></tr>
+  <template id="memFeeTpl"><div id="memFee"><div class="mf-page">
+  <div class="mf-card mf-rate-card">
+    <div class="mf-ratebar">「夏天Jackey」数字版游戏租赁 <em>会员资费</em>标准</div>
+    <div class="mf-rate-swipe">← 左右滑动查看完整表格 →</div>
+    <div class="mf-rate-wrap">
+      <table class="mf-rate">
+        <tr>
+          <th class="mf-col-cat">类别</th><th>方案</th><th>权限<br>版本</th><th>会费</th><th>可玩<br>游戏</th>
+          <th>会员价</th><th>租期</th><th>租赁数量</th><th>押金</th><th>备注</th>
+        </tr>
+        <tr>
+          <td class="mf-grp" rowspan="2">高<br>级<br>会<br>员</td>
+          <td class="mf-plan">A</td>
+          <td class="mf-cert">非认证<br>可认证<br>(2选1)</td>
+          <td class="mf-fee">258元/年</td>
+          <td class="mf-play">发售<br>满6个月</td>
+          <td class="mf-p1">1元</td>
+          <td class="mf-term">会员期内<br>不限时</td>
+          <td class="mf-qty" rowspan="2">1个/次</td>
+          <td class="mf-dep" rowspan="4">免押</td>
+          <td class="mf-remark">以下情况按非会员标准价打7折短租：<br>①租赁1个月&lt;发售&lt;6个月的游戏<br>②持有的游戏不归还，租赁第2个游戏</td>
+        </tr>
+        <tr>
+          <td class="mf-plan">B</td>
+          <td class="mf-cert">非认证<br>可认证<br>(2选1)</td>
+          <td class="mf-fee">458元/年</td>
+          <td class="mf-play">发售<br>满1个月</td>
+          <td class="mf-p1">1元</td>
+          <td class="mf-term">会员期内<br>不限时</td>
+          <td class="mf-remark">以下情况按非会员标准价打7折短租：<br>①租赁发售&lt;1个月的游戏<br>②持有的游戏不归还，租赁第2个游戏</td>
+        </tr>
+        <tr>
+          <td class="mf-grp" rowspan="2">租<br>赁<br>兑<br>换<br>券</td>
+          <td class="mf-plan">C</td>
+          <td class="mf-cert">非认证</td>
+          <td class="mf-fee">298元/12张</td>
+          <td class="mf-play">全部<br>(含首发)</td>
+          <td class="mf-p1">1元</td>
+          <td class="mf-term">7天/张券</td>
+          <td class="mf-qty" rowspan="2">12个</td>
+          <td class="mf-remark" rowspan="2">①新发售游戏也可使用<br>②每次兑换消耗1张券+1元（租用7天）<br>③永久有效，12个游戏用完即止</td>
+        </tr>
+        <tr>
+          <td class="mf-plan">D</td>
+          <td class="mf-cert">非认证</td>
+          <td class="mf-fee">598元/12张</td>
+          <td class="mf-play">全部<br>(含首发)</td>
+          <td class="mf-p1">1元</td>
+          <td class="mf-term">7天/张券</td>
+        </tr>
       </table>
-    </div>
-    <div class="mf-note">
-      <div class="mf-t">备注</div>
-      <div>1. <em>【会员价 · 限时】</em>持有 1 个游戏；<br>
-      2. 持有的游戏不归还，额外租赁按 <em>【标准价 7 折 · 限时】</em> 收费。</div>
-    </div>
-  </div>
-
-  <div class="mf-card mf-t-purple">
-    <h2><span class="mf-tag">不限时会员</span> <span>方案 E</span> <span class="mf-hl">（会员期内不限时）</span></h2>
-    <div class="mf-lead">发售 &gt; 1 个月的游戏会员期内不限时持有；<br>发售 &lt; 1 个月的游戏按标准价 7 折限时租赁。</div>
-    <div class="mf-tw">
-      <table>
-        <tr><th>方案</th><th>租赁版本</th><th>会员费</th><th>可玩游戏</th><th>会员价</th><th>租期</th></tr>
-        <tr><td rowspan="2"><span class="mf-badge">E</span></td><td class="mf-cert">非认证</td><td class="mf-fee">458元/年</td><td>发售 &gt; 1 个月</td><td class="mf-p1">1元</td><td>不限时</td></tr>
-        <tr><td class="mf-cert">可认证</td><td class="mf-fee">598元/年</td><td>发售 &gt; 1 个月</td><td class="mf-p1">2元</td><td>不限时</td></tr>
-      </table>
-    </div>
-    <div class="mf-note">
-      <div class="mf-t">备注</div>
-      <div>1. <em>【会员价 · 不限时】</em>持有 1 个发售 &gt; 1 个月的游戏；<br>
-      2. <em>【标准价 7 折 · 限时】</em>持有 1 个发售 &lt; 1 个月的游戏；<br>
-      3. 持有的游戏不归还，额外租赁按发售时间打折：<br>
-      <span class="mf-tier">6 折</span>1 个月 &lt; 发售 ≤ 6 个月<br>
-      <span class="mf-tier">5 折</span>6 个月 &lt; 发售 ≤ 12 个月<br>
-      <span class="mf-tier">4 折</span>12 个月 &lt; 发售 ≤ 24 个月<br>
-      <span class="mf-tier">3 折</span>发售 &gt; 24 个月</div>
-    </div>
-  </div>
-
-  <div class="mf-card mf-t-gold">
-    <h2><span class="mf-tag">终身会员</span> <span>方案 F</span> <span class="mf-hl">（一次付费，终身有效）</span></h2>
-    <div class="mf-lead">所有游戏都能玩，按游戏发售时间打3-7折</div>
-    <div class="mf-tw">
-      <table>
-        <tr><th>方案</th><th>租赁版本</th><th>会员费</th><th>可玩游戏</th><th>会员价</th><th>租期</th></tr>
-        <tr><td rowspan="2"><span class="mf-badge">F</span></td><td class="mf-cert">非认证</td><td class="mf-fee">558元/终身</td><td>所有</td><td class="mf-p1">标准价 3–7 折</td><td>7 天</td></tr>
-        <tr><td class="mf-cert">可认证</td><td class="mf-fee">798元/终身</td><td>所有</td><td class="mf-p1">标准价 3–7 折</td><td>7 天</td></tr>
-      </table>
-    </div>
-    <div class="mf-note">
-      <div class="mf-t">备注</div>
-      <div>1. <em>【标准价打折 · 限时】</em>持有 1 个游戏：<br>
-      <span class="mf-tier">7 折</span>发售 &lt; 1 个月<br>
-      <span class="mf-tier">6 折</span>1 个月 &lt; 发售 ≤ 6 个月<br>
-      <span class="mf-tier">5 折</span>6 个月 &lt; 发售 ≤ 12 个月<br>
-      <span class="mf-tier">4 折</span>12 个月 &lt; 发售 ≤ 24 个月<br>
-      <span class="mf-tier">3 折</span>发售 &gt; 24 个月<br>
-      2. 持有的游戏不归还，额外租赁按 <em>【标准价 · 限时】</em> 收费</div>
     </div>
   </div>
 
   <div class="mf-card">
     <h2>🎮 游戏说明</h2>
     <ul class="mf-list">
-      <li><b>会员一经办理，不得以任何理由退费。</b></li>
-      <li><b>非认证：</b>用卖家账号玩游戏，存档 / 进度 / 奖杯保留在卖家账号。<br>
-          <b>可认证：</b>用买家账号玩游戏，存档 / 进度 / 奖杯保留在买家账号。<br>
-          <b>限定版：</b>离线认证 30 天，按标准价计费，不享会员折扣。</li>
+      <li>会员一经办理不得以任何理由退费</li>
+      <li>非认证：用卖家账号游玩，存档/进度/奖杯保留在卖家账号</li>
+      <li>可认证：用买家账号游玩，存档/进度/奖杯保留在买家账号</li>
+      <li>限定版：离线认证30天，按标准价计费，不享会员优惠</li>
+      <li>方案AB会员，每个游戏的可认证or非认证版本可任选其一</li>
     </ul>
   </div>
 
   <div class="mf-card mf-notice">
     <h2>⚠️ 注意事项</h2>
     <ul class="mf-list">
-      <li>此服务仅支持<b>会员本人</b>使用，禁止外借或转让、租非认证改认证、登录多台主机 / 手机 APP / 网页、修改账号资料。</li>
-      <li>账号解除认证后必须<b>第一时间联系商家回收账号</b>；私自解除未联系商家导致无法回收的，按续期计费至会员期结束。</li>
-      <li>付款前请咨询商家核对细则，会员费一经办理<b>不支持退款</b>。</li>
+      <li>此服务仅支持会员本人使用，禁止外借或转让给他人使用、租不认证改认证、登录多台主机、登录手机APP、登录网页、修改账号资料、账号内充值消费</li>
+      <li>账号解绑后必须第一时间联系我回收账号，如因私自解绑后未联系我确认，造成账号无法回收，则按续期计费，直至会员期结束</li>
     </ul>
-    <div class="mf-warn">违规使用，本店有权取消会员资格并终止服务。</div>
+    <div class="mf-warn">若违规使用，本店有权取消会员资格，终止服务</div>
   </div>
 </div></div>
 </template>
